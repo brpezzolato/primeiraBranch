@@ -1,5 +1,7 @@
 body {
-    background-color: green;
+    background-color: #08603d;
+    display: flex;
+    justify-content: center;
 }
 
 h1 {
